@@ -100,6 +100,14 @@ https://courses.datatalks.club/sma-zoomcamp-2026/project/project1
 
 > Note: the project is intended to be completed within 2 weeks after Homework 5 is finished.
 
+### Attempt 2
+* [2026, Project submission attempt 2]
+Submission is open now until end of day 2026-12-13 (Sun, 23:59:59 GMT, Dublin time)
+https://courses.datatalks.club/sma-zoomcamp-2026/project/project2
+* [2026, Project review attempt 2]
+Please review 3 peers projects until end of day 2026-12-21 (Mon, 23:59:59 GMT, Dublin time)
+https://courses.datatalks.club/sma-zoomcamp-2026/project/project2/eval
+
 ---
 
 ### 2025
