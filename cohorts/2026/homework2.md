@@ -131,12 +131,12 @@ How would you change the strategy if you want to **increase profitability**?
 ---
 ## Submitting the solutions
 
-Form for submitting: https://courses.datatalks.club/sma-zoomcamp-2026/homework/hw02
+Form for submitting: https://datatalks.club/courses/sma-zoomcamp-2026/homework/hw02
 
 ---
 ## Leaderboard
 
-Leaderboard link: https://courses.datatalks.club/sma-zoomcamp-2026/leaderboard
+Leaderboard link: https://datatalks.club/courses/sma-zoomcamp-2026/leaderboard
 
 ---
 

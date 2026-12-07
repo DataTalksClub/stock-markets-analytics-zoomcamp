@@ -117,11 +117,11 @@ Write a few clear sentences describing your strategy and how you would implement
 ---
 ## Submitting the solutions
 
-Form for submitting: https://courses.datatalks.club/sma-zoomcamp-2026/homework/hw04
+Form for submitting: https://datatalks.club/courses/sma-zoomcamp-2026/homework/hw04
 
 ---
 ## Leaderboard
 
-Leaderboard link: https://courses.datatalks.club/sma-zoomcamp-2026/leaderboard
+Leaderboard link: https://datatalks.club/courses/sma-zoomcamp-2026/leaderboard
 
 ---

@@ -12,7 +12,7 @@ The table includes the following columns:
 - **Country**: The country of origin of the student.
 - **github_link**: Link to the GitHub repository where the capstone project code and documentation are hosted.
 
-This table highlights the top performers for the capstone project portion of the course. Note that the overall **course leaderboard** also includes points for home assignments and other activities. You can view the full course leaderboard here: [2024 Course Leaderboard on DataTalks.Club](https://courses.datatalks.club/sma-zoomcamp-2024/leaderboard).
+This table highlights the top performers for the capstone project portion of the course. Note that the overall **course leaderboard** also includes points for home assignments and other activities. You can view the full course leaderboard here: [2024 Course Leaderboard on DataTalks.Club](https://datatalks.club/courses/sma-zoomcamp-2024/leaderboard).
 
 ---
 

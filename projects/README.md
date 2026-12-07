@@ -96,17 +96,17 @@ Suggested set of things to include:
 ### Attempt 1
 * [2026, Project submission attempt 1]
 Submission is open now until end of day 2026-11-20 (Fri, 23:59:59 GMT, Dublin time)
-https://courses.datatalks.club/sma-zoomcamp-2026/project/project1
+https://datatalks.club/courses/sma-zoomcamp-2026/project/project1
 
 > Note: the project is intended to be completed within 2 weeks after Homework 5 is finished.
 
 ### Attempt 2
 * [2026, Project submission attempt 2]
 Submission is open now until end of day 2026-12-13 (Sun, 23:59:59 GMT, Dublin time)
-https://courses.datatalks.club/sma-zoomcamp-2026/project/project2
+https://datatalks.club/courses/sma-zoomcamp-2026/project/project2
 * [2026, Project review attempt 2]
 Please review 3 peers projects until end of day 2026-12-21 (Mon, 23:59:59 GMT, Dublin time)
-https://courses.datatalks.club/sma-zoomcamp-2026/project/project2/eval
+https://datatalks.club/courses/sma-zoomcamp-2026/project/project2/eval
 
 ---
 
@@ -114,16 +114,16 @@ https://courses.datatalks.club/sma-zoomcamp-2026/project/project2/eval
 ### Attempt 1
 * [2025, Project submission attempt 1]
 Please submit your projects here before end of day 2025-08-25 (23:59:59 GMT+1)
-https://courses.datatalks.club/sma-zoomcamp-2025/project/project1
+https://datatalks.club/courses/sma-zoomcamp-2025/project/project1
 * [2025, Project review attempt 1]
-Please review 3 peers projects between 2025-08-25 (00:00:00 GMT+1) and 2025-09-03 (23:59:59 GMT+1) https://courses.datatalks.club/sma-zoomcamp-2025/project/project1/eval
+Please review 3 peers projects between 2025-08-25 (00:00:00 GMT+1) and 2025-09-03 (23:59:59 GMT+1) https://datatalks.club/courses/sma-zoomcamp-2025/project/project1/eval
 
 ### Attempt 2
 * [2025, Project submission attempt 2]
 Please submit your projects here before end of day 2025-09-22 (23:59:59 GMT+1)
-https://courses.datatalks.club/sma-zoomcamp-2025/project/project2
+https://datatalks.club/courses/sma-zoomcamp-2025/project/project2
 * [2025, Project review attempt 2]
-Please review 3 peers projects between 2025-09-23 (00:00:00 GMT+1) and 2025-09-29 (23:59:59 GMT+1) https://courses.datatalks.club/sma-zoomcamp-2025/project/project2/eval
+Please review 3 peers projects between 2025-09-23 (00:00:00 GMT+1) and 2025-09-29 (23:59:59 GMT+1) https://datatalks.club/courses/sma-zoomcamp-2025/project/project2/eval
 
 ---
 
@@ -131,13 +131,13 @@ Please review 3 peers projects between 2025-09-23 (00:00:00 GMT+1) and 2025-09-2
 ### Attempt 1
 * [2024, Project submission attempt 1]
 Please submit your projects here before end of day 2024-07-15 (23:59:59 GMT+1)
-https://courses.datatalks.club/sma-zoomcamp-2024/project/project1
+https://datatalks.club/courses/sma-zoomcamp-2024/project/project1
 * [2024, Project review attempt 1]
-Please review 3 peers projects between 2024-07-16 (00:00:00 GMT+1) and 2024-07-23 (23:59:59 GMT+1) https://courses.datatalks.club/sma-zoomcamp-2024/project/project1/eval
+Please review 3 peers projects between 2024-07-16 (00:00:00 GMT+1) and 2024-07-23 (23:59:59 GMT+1) https://datatalks.club/courses/sma-zoomcamp-2024/project/project1/eval
 
 ### Attempt 2
 * [2024, Project submission attempt 2]
 Please submit your projects here before end of day 2024-08-05 (23:59:59 GMT+1)
-https://courses.datatalks.club/sma-zoomcamp-2024/project/project2
+https://datatalks.club/courses/sma-zoomcamp-2024/project/project2
 * [2024, Project review attempt 2]
-Please review 3 peers projects between 2024-08-06 (00:00:00 GMT+1) and 2024-08-12 (23:59:59 GMT+1) https://courses.datatalks.club/sma-zoomcamp-2024/project/project2/eval
+Please review 3 peers projects between 2024-08-06 (00:00:00 GMT+1) and 2024-08-12 (23:59:59 GMT+1) https://datatalks.club/courses/sma-zoomcamp-2024/project/project2/eval

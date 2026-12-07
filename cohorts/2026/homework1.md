@@ -142,11 +142,11 @@ Using the data sources we have covered (or any others you find relevant), downlo
 
 ## Submitting the solutions
 
-Form for submitting: https://courses.datatalks.club/sma-zoomcamp-2026/homework/hw01
+Form for submitting: https://datatalks.club/courses/sma-zoomcamp-2026/homework/hw01
 
 ---
 ## Leaderboard
 
-Leaderboard link: https://courses.datatalks.club/sma-zoomcamp-2026/leaderboard
+Leaderboard link: https://datatalks.club/courses/sma-zoomcamp-2026/leaderboard
 
 ---

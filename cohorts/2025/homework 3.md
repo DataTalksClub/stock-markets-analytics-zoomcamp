@@ -177,11 +177,11 @@ Alternatively, you may propose a completely different approach based on your int
 ---
 ## Submitting the solutions
 
-Form for submitting: https://courses.datatalks.club/sma-zoomcamp-2025/homework/hw03
+Form for submitting: https://datatalks.club/courses/sma-zoomcamp-2025/homework/hw03
 
 ---
 ## Leaderboard
 
-Leaderboard link: https://courses.datatalks.club/sma-zoomcamp-2025/leaderboard
+Leaderboard link: https://datatalks.club/courses/sma-zoomcamp-2025/leaderboard
 
 ---
