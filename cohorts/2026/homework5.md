@@ -83,12 +83,12 @@ You may use AI to brainstorm or challenge your reasoning. Your final answers sho
 
 ## Submitting the solutions
 
-Form for submitting: https://courses.datatalks.club/sma-zoomcamp-2026/homework/hw05
+Form for submitting: https://datatalks.club/courses/sma-zoomcamp-2026/homework/hw05
 
 ---
 
 ## Leaderboard
 
-Leaderboard link: https://courses.datatalks.club/sma-zoomcamp-2026/leaderboard
+Leaderboard link: https://datatalks.club/courses/sma-zoomcamp-2026/leaderboard
 
 ---
