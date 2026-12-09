@@ -6,11 +6,11 @@ outcome: Apply Python, data analysis, and machine learning to build and evaluate
 starting_point: You want to move from looking at market charts to analyzing the underlying data and testing your ideas with Python.
 prerequisites: You can write Python and work with tabular data in notebooks.
 progression:
-  - heading: I can inspect market data, but I cannot test an idea yet
+  - heading: Start with stock-market data and Python
     description: I want to move from watching charts to asking reproducible questions about market behaviour.
-  - heading: I build a repeatable analytics workflow
+  - heading: Practice collecting data, building features and testing trading ideas
     description: I collect financial data, engineer features, explore signals, and evaluate them with Python and machine learning.
-  - heading: I evaluate a stock-market strategy
+  - heading: Finish with a tested stock-market strategy
     description: I turn an investment hypothesis into a project with measurable results and a clear account of its limits.
 homework_summaries:
   - slug: hw01
