@@ -2,16 +2,16 @@ schema_version: 1
 content_id: dd91fed9-2521-4e31-8e6a-0727e0b3fda1
 slug: sma-zoomcamp
 title: Stock Markets Analytics Zoomcamp
-outcome: Apply Python, data analysis, and machine learning to build and evaluate stock market trading strategies.
+outcome: Collect stock market data with Python, train models on it, and backtest trading strategies.
 starting_point: You want to move from looking at market charts to analyzing the underlying data and testing your ideas with Python.
 prerequisites: You can write Python and work with tabular data in notebooks.
 progression:
   - heading: Start with stock-market data and Python
-    description: I want to move from watching charts to asking reproducible questions about market behaviour.
+    description: You want to go from reading charts to asking questions about the market that you can test and reproduce.
   - heading: Practice collecting data, building features and testing trading ideas
-    description: I collect financial data, engineer features, explore signals, and evaluate them with Python and machine learning.
+    description: You use Python to pull market data and train machine learning models on it.
   - heading: Finish with a tested stock-market strategy
-    description: I turn an investment hypothesis into a project with measurable results and a clear account of its limits.
+    description: You turn an investment idea into a project with measured results and a written account of its limits.
 homework_summaries:
   - slug: hw01
     summary: Collect and explore stock-market data sources in Python.
@@ -20,7 +20,7 @@ homework_summaries:
   - slug: hw03
     summary: Build and evaluate models for financial time-series data.
   - slug: hw04
-    summary: Turn model signals into a trading strategy and simulate its performance.
+    summary: Turn model predictions into a trading strategy and simulate its performance.
   - slug: hw05
     summary: Extend the strategy workflow with deployment and daily automation.
 repository_url: https://github.com/DataTalksClub/stock-markets-analytics-zoomcamp
