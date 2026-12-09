@@ -11,7 +11,7 @@ progression:
   - heading: Practice collecting data, building features and testing trading ideas
     description: You use Python to pull market data and train machine learning models on it.
   - heading: Finish with a tested stock-market strategy
-    description: You turn an investment idea into a project with measured results and a written account of its limits.
+    description: You turn an investment idea into a project with measured results and a written summary of its limits.
 homework_summaries:
   - slug: hw01
     summary: Collect and explore stock-market data sources in Python.
