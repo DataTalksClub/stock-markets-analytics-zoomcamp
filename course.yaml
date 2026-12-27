@@ -12,19 +12,26 @@ progression:
     description: You use Python to pull market data and train machine learning models on it.
   - heading: Finish with a tested stock-market strategy
     description: You turn an investment idea into a project with measured results and a written summary of its limits.
-homework_summaries:
-  - slug: hw01
-    summary: Collect and explore stock-market data sources in Python.
-  - slug: hw02
-    summary: Clean, join, and analyze market data with pandas DataFrames.
-  - slug: hw03
-    summary: Build and evaluate models for financial time-series data.
-  - slug: hw04
-    summary: Turn model predictions into a trading strategy and simulate its performance.
-  - slug: hw05
-    summary: Extend the strategy workflow with deployment and daily automation.
 repository_url: https://github.com/DataTalksClub/stock-markets-analytics-zoomcamp
 docs_url: https://datatalks.club/docs/courses/stock-markets-analytics-zoomcamp/
 faq_url: https://datatalks.club/faq/stock-markets-analytics-zoomcamp.html
 hashtag: smazoomcamp
 published: true
+syllabus:
+  - title: "Module 1: Introduction and Data Sources"
+    slug: hw01
+    summary: "Set up Colab, download financial data, and learn how to choose an API."
+  - title: "Module 2: Working with the Data (in Pandas)"
+    slug: hw02
+    summary: "Clean and join datasets, generate features, and explore correlations with pandas."
+  - title: "Module 3: Analytical Modeling"
+    slug: hw03
+    summary: "Test hypotheses and evaluate financial time-series predictions."
+  - title: "Module 4: Trading Strategy and Simulation"
+    slug: hw04
+    summary: "Develop trading rules and simulate their results."
+  - title: "Module 5: Deployment and Automation"
+    slug: hw05
+    summary: "Deploy the workflow and automate regular runs."
+  - title: "Project"
+    project: project1
